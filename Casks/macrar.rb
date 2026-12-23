@@ -1,6 +1,6 @@
 cask "macrar" do
-  version "0.4.0"
-  sha256 "b1cb371f973334d412608363131b3c0c2bb665d2ee9d8d21b37c9a7c1b8f5f19"
+  version "0.5.0"
+  sha256 "39cd5826998b04e55d0217af3851bc2ba50049b21feccfc87cd63e6cd073b73a"
 
   url "https://github.com/waagbo/macrar/releases/download/v#{version}/MacRAR-#{version}.dmg"
   name "MacRAR"
