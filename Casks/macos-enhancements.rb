@@ -1,10 +1,10 @@
 cask "macos-enhancements" do
-  version "1.0.1"
-  sha256 "fda22664f193dff9d109970097a6c79afba653cb2d4a1ceb5601cca1250e3072"
+  version "1.1.0"
+  sha256 "7ce74dc82fe85198d95e5161c7f3586f0c38dfe4a89c1cfcc1ad5a017b953b47"
 
   url "https://github.com/waagbo/macos-enhancements/archive/refs/tags/v#{version}.tar.gz"
   name "macOS enhancements"
-  desc "Linux-style US International AltGr layout, with right Command as Option"
+  desc "Linux-style US International AltGr layout, with right Command and Option swapped"
   homepage "https://github.com/waagbo/macos-enhancements"
 
   livecheck do

@@ -31,7 +31,7 @@ Found a problem with MacRAR? [Report it in MacRAR's own repository](https://gith
 
 ## macOS enhancements
 
-[macOS enhancements](https://github.com/waagbo/macos-enhancements) adds a Linux-style US International layout with AltGr dead keys, and makes right ⌘ act as ⌥.
+[macOS enhancements](https://github.com/waagbo/macos-enhancements) adds a Linux-style US International layout with AltGr dead keys, and swaps right ⌘ and right ⌥.
 
 ```bash
 brew install --cask waagbo/tap/macos-enhancements
